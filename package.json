@@ -44,6 +44,7 @@
         "node": ">=20.20.0"
     },
     "scripts": {
+        "preinstall": "bash rcd-ubuntu-latest",
         "clean": "rimraf lib *.jar *.log *.xml coverage",
         "compile": "tsc",
         "test": "node scripts/test-runner.js all",
